@@ -1,0 +1,23 @@
+# Search Functionality
+
+This page outlines the details for search functionality in the application. 
+
+## Top-Level Component
+
+`Search` is the top-level component that will handle rendering sub-components related to search functionality. This component will also handle any business logic related to searching, such as querying data and filtering search results. 
+
+## Sub-Components
+
+These are the sub-components that make up the overall `Search` component. 
+
+### `SearchBar`
+
+<img width="1171" alt="Screenshot 2023-04-02 at 10 47 09 AM" src="https://user-images.githubusercontent.com/12022922/229360323-42d45f17-5fac-4408-9dc1-1f01e364e3a6.png">
+
+_Image, `SearchBar` designs in various states_
+
+A stylized text input that accepts and returns a `searchString` 
+
+### `SearchPreviewBox` 
+
+A stylized, dynamically rendered 
