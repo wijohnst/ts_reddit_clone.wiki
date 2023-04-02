@@ -22,17 +22,17 @@ _Image, `SearchBar` designs in various states_
 
 A stylized text input that accepts and returns a `searchString`.
 
-### `SearchPreviewList` 
+### `TrendingSuggestionList` 
 
-A stylized container of dynamically rendered `SearchPreviewItem` list elements.
+A stylized container of dynamically rendered `TrendingSuggestionItem` list elements.This is what is rendered when the `SearchBar` is focused but a search term has not been entered yet.
 
-#### `SearchPreviewItem`
+#### `TrendingSuggestionItem`
 
 <img width="1191" alt="Screenshot 2023-04-02 at 11 24 34 AM" src="https://user-images.githubusercontent.com/12022922/229362565-333caeb0-ecde-4227-bf14-55e1e4a8ef8f.png">
 
-_`SearchPreviewItem` Designs_
+_`TrendingSuggestionItem` Designs_
 
-The `SearchPreviewItem` should return an `<li>` element. The component should be rendered in one of three dynamic state:
+The `TrendingSuggestionItem` should return an `<li>` element. The component should be rendered in one of three dynamic state:
 
 1. `Loading`
 2. `Default`
