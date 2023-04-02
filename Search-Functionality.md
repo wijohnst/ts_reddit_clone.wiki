@@ -20,8 +20,10 @@ These are the sub-components that make up the overall `Search` component.
 
 _Image, `SearchBar` designs in various states_
 
-A stylized text input that accepts and returns a `searchString` 
+A stylized text input that accepts and returns a `searchString`.
 
-### `SearchPreviewBox` 
+### `SearchPreviewList` 
 
-A stylized container of dynamically rendered 
+A stylized container of dynamically rendered `SearchPreview` list items.
+
+
