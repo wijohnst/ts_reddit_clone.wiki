@@ -28,10 +28,13 @@ A stylized container of dynamically rendered `SearchPreviewItem` list elements.
 
 #### `SearchPreviewItem`
 
-<img width="1303" alt="Screenshot 2023-04-02 at 11 18 41 AM" src="https://user-images.githubusercontent.com/12022922/229362268-647ad60b-c03b-4167-8030-dd50f81781f9.png">
+<img width="1191" alt="Screenshot 2023-04-02 at 11 24 34 AM" src="https://user-images.githubusercontent.com/12022922/229362565-333caeb0-ecde-4227-bf14-55e1e4a8ef8f.png">
 
 _`SearchPreviewItem` Designs_
 
-The `SearchPreviewItem` should return an `<li>` element.
+The `SearchPreviewItem` should return an `<li>` element. The component should be rendered in one of three dynamic state:
 
+1. `Loading`
+2. `Default`
+3. `Hover`
 
