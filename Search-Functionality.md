@@ -24,6 +24,14 @@ A stylized text input that accepts and returns a `searchString`.
 
 ### `SearchPreviewList` 
 
-A stylized container of dynamically rendered `SearchPreview` list items.
+A stylized container of dynamically rendered `SearchPreviewItem` list elements.
+
+#### `SearchPreviewItem`
+
+<img width="1303" alt="Screenshot 2023-04-02 at 11 18 41 AM" src="https://user-images.githubusercontent.com/12022922/229362268-647ad60b-c03b-4167-8030-dd50f81781f9.png">
+
+_`SearchPreviewItem` Designs_
+
+The `SearchPreviewItem` should return an `<li>` element.
 
 
