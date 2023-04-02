@@ -2,6 +2,10 @@
 
 This page outlines the details for search functionality in the application. 
 
+![search_demo](https://user-images.githubusercontent.com/12022922/229360528-33e1ebb9-174c-4592-a5b9-d085a3a03160.gif)
+
+_Screen capture, demo of the original search functionality from `Reddit.com`_
+
 ## Top-Level Component
 
 `Search` is the top-level component that will handle rendering sub-components related to search functionality. This component will also handle any business logic related to searching, such as querying data and filtering search results. 
@@ -20,4 +24,4 @@ A stylized text input that accepts and returns a `searchString`
 
 ### `SearchPreviewBox` 
 
-A stylized, dynamically rendered 
+A stylized container of dynamically rendered 
