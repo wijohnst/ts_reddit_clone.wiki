@@ -26,6 +26,10 @@ A stylized text input that accepts and returns a `searchString`.
 
 A stylized container of dynamically rendered `TrendingSuggestionItem` list elements.This is what is rendered when the `SearchBar` is focused but a search term has not been entered yet.
 
+![suggestion_list_demo](https://user-images.githubusercontent.com/12022922/229498545-ce85bf22-da32-45f2-ada6-0f5b3cafddc5.gif)
+
+_Screen capture, `TrendingSuggestionList` prototype_
+
 #### `TrendingSuggestionItem`
 
 <img width="1191" alt="Screenshot 2023-04-02 at 11 24 34 AM" src="https://user-images.githubusercontent.com/12022922/229362565-333caeb0-ecde-4227-bf14-55e1e4a8ef8f.png">
